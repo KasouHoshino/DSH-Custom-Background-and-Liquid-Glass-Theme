@@ -1,0 +1,28 @@
+{
+  "name": "@local/dsh-custom-background_by_nagisa",
+  "version": "1.1.2",
+  "private": true,
+  "type": "module",
+  "description": "为 DeepSeek Harness 的 Web 界面提供自定义渐变或图片背景，并叠加 Apple 风格的毛玻璃材质；在「设置 → 通用」中提供独立入口。",
+  "icon": "icon.png",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*": "./locale/*",
+    "./package.json": "./package.json"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-settings-general",
+        "@deepseek-ai/dsh-client-ui-theme"
+      ]
+    }
+  }
+}

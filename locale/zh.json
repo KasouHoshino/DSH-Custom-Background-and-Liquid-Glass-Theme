@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "dsh-custom-background",
+    "description": "为 DeepSeek Harness 的 Web 界面提供自定义渐变或图片背景，并叠加 Apple 风格的毛玻璃材质；在「设置 → 通用」中提供独立入口。",
+    "detail": "README.zh.md"
+  }
+}
